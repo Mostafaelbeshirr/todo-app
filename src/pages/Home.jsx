@@ -45,7 +45,7 @@ function Home({addTodo, todos, toggleTodo, deleteTodo, handleOpenEdit}) {
                 ))}
             </div>
             {filterTodos.length === 0 ? (
-                <p>No tasks found</p>
+                <p className='text-center text-gray-500'>No tasks found</p>
             ) : (
                 <TodoList 
                 filterTodos = {filterTodos} 

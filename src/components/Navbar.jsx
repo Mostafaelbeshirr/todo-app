@@ -43,7 +43,7 @@ const Navbar = () => {
 
     return (
         <header
-        className="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-sm z-40">
+        className="sticky top-0 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-800 shadow-sm z-40">
             <div 
             ref={topHeaderRef}
             className="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
