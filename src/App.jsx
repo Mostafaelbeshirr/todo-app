@@ -46,7 +46,7 @@ const App = () => {
   return (
     <ThemeProvider>
       <BrowserRouter>
-        <div className="min-h-screen flex flex-col bg-white dark:bg-gray-900 text-black dark:text-white pt-16">
+        <div className="min-h-screen flex flex-col bg-white dark:bg-gray-900 text-black dark:text-white">
           <Navbar />
           <EditTodoModal 
           key={editTodoData?.id}
